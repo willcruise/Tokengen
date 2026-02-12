@@ -1,0 +1,23 @@
+{
+  "name": "tokengen",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Token generator contracts + Polygon deployment scripts",
+  "scripts": {
+    "compile": "hardhat compile",
+    "deploy:amoy": "hardhat run scripts/deploy.js --network polygonAmoy",
+    "deploy:polygon": "hardhat run scripts/deploy.js --network polygonMainnet",
+    "deploy:erc20-factory:amoy": "hardhat run scripts/deploy-erc20-factory.js --network polygonAmoy",
+    "deploy:erc20-factory:polygon": "hardhat run scripts/deploy-erc20-factory.js --network polygonMainnet",
+    "test:erc20-factory": "node scripts/test-erc20-factory.js",
+    "serve:erc20": "node api/erc20Server.js"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.0.0",
+    "dotenv": "^16.4.5",
+    "hardhat": "^2.22.19"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.2"
+  }
+}
